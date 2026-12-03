@@ -13,5 +13,5 @@
 #
 
 include:
-  - board: nrfmicro_13
+  - board: nrfmicro/nrf52840/zmk
     shield: qalice68
